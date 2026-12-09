@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "helix-tower-bot"
+version = "0.1.0"
+description = "An OpenCV and X11 bot for the Helix tower mini-game"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2,<3",
+    "opencv-python>=4.10,<6",
+    "python-xlib>=0.33,<1",
+]
+
+[project.scripts]
+helix-bot = "helix_bot.autoplay:main"
+helix-view = "helix_bot.viewer:main"
+
+[tool.setuptools.packages.find]
+include = ["helix_bot*"]
+
+[tool.setuptools.package-data]
+helix_bot = ["assets/*.npz", "assets/*.png"]

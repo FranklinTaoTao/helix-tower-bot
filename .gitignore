@@ -1,0 +1,12 @@
+/.venv/
+/build/
+/dist/
+/runs/
+__pycache__/
+*.egg-info/
+*.py[cod]
+*.jsonl
+*.webm
+*.mp4
+.env
+.DS_Store
